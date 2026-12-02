@@ -1,6 +1,15 @@
 # Erdős minimum overlap upper bound
 
-Kairui Feng (冯恺睿), Shanghai Innovation Institute (SII) and Tongji University.
+冯恺睿（SII、同济大学）  
+Kairui Feng (Shanghai Innovation Institute (SII) and Tongji University)
+
+## 中文说明
+
+构造把 `[-1,1]` 等分为 `1,204,224` 段，每段的高度为 `q[i]/10^16`。这些整数高度满足上下界和精确的总质量约束。重叠积分在相邻网格位移之间是仿射函数，最大值可在所有整数网格位移上求得。两套整数验证程序给出相同的精确分数，向上舍入到 18 位小数得到上界 **`0.380855635307967949`**。
+
+证书以 gzip 压缩保存。解压后是小端序 64 位整数数组。下方命令可复算。这个构造沿用并改进 J. P. Samar 在 PR #494 报告的 301,056 段构造。 [上游比较](https://github.com/teorth/optimizationproblems/pull/494)
+
+## Technical note
 
 The exact upper bound for `C_1b` is
 
